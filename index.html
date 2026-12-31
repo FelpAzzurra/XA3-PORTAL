@@ -41353,4 +41353,19 @@ html body #tokenPage #aiLab.ai-shell::before,html body #tokenPage #aiLab #xa3Pos
 #tokenPage #aiLab .signal-decision-wrap #aiSignalOrb:after{animation:xa16orbit 25s linear infinite!important}
 @keyframes xa16orbit{to{rotate:360deg}}
 @media(prefers-reduced-motion:reduce){#tokenPage #aiLab .signal-decision-wrap #aiSignalOrb:after{animation:none!important}}
-</style></body></html>
+</style><script id="xa3-community-links">
+(function(){
+ if(window.top!==window.self || location.search)return;
+ function follow(){
+  if(location.search||typeof window.XA3_ACTIVATE_PAGE!=='function')return;
+  const id=location.hash.slice(1);
+  if(!['homePage','newEntriesPage','dexPage','tokenPage','walletPage'].includes(id)||!document.getElementById(id))return;
+  document.querySelector('#qxIntro button')?.click();
+  window.XA3_ACTIVATE_PAGE(id);
+  window.scrollTo(0,0);
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',follow,{once:true});else follow();
+ window.addEventListener('hashchange',follow);
+})();
+</script>
+</body></html>
